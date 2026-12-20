@@ -26,21 +26,6 @@ Open 16 Raindrop bookmarks in new tabs and delete them — one click.
 > **Allow popups for `app.raindrop.io`.**  
 > Click the icon in the address bar and permit popups for this site.
 
-## How it works
-
-The script operates entirely through DOM manipulation — no API keys or
-extra authentication required.
-
-| Phase | What happens |
-| --- | --- |
-| Page load | Waits for `article[data-id]` elements via MutationObserver, then shows the count on the button |
-| Button click (sync) | Opens up to 16 bookmarks via `window.open` inside the synchronous click handler (bypasses popup blocker) |
-| After tabs open (async) | Clicks each `[data-button="remove"]` button with a 400 ms delay between each |
-| After deletion | Waits 600 ms, then refreshes the count |
-
-It piggybacks on your existing Raindrop session — no login or token setup
-needed.
-
 ## Notes
 
 - Up to **16 bookmarks** are processed per click (configurable via the

@@ -68,7 +68,7 @@
 	async function deleteItems(ids) {
 		for (let i = 0; i < ids.length; i++) {
 			await new Promise((r) => setTimeout(r, 400));
-			setStatus(`Removing ${i + 1} / ${ids.length}…`);
+			setStatus(`Sweeping ${i + 1} / ${ids.length}…`);
 			document
 				.querySelector(`article[data-id="${ids[i]}"] [data-button="remove"]`)
 				?.click();
