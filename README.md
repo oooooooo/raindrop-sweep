@@ -26,12 +26,6 @@ Open 16 Raindrop bookmarks in new tabs and delete them — one click.
 > **Allow popups for `app.raindrop.io`.**  
 > Click the icon in the address bar and permit popups for this site.
 
-## Notes
-
-- Up to **16 bookmarks** are processed per click (configurable via the
-  `OPEN_LIMIT` constant).
-- May break if Raindrop.io changes its DOM structure.
-
 ## License
 
 [ISC License](./LICENSE)
