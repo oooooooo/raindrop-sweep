@@ -5,8 +5,6 @@
 
 Open 16 Raindrop bookmarks in new tabs and delete them — one click.
 
-> Unofficial userscript. Not affiliated with Raindrop.io.
-
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (Chrome) or
