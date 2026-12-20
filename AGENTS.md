@@ -3,8 +3,8 @@
 ## Project structure
 
 ```text
-draindrop/
-├── draindrop.user.js   # Userscript
+raindrop-sweep/
+├── raindrop-sweep.user.js   # Userscript
 ├── README.md
 └── AGENTS.md
 ```
@@ -16,8 +16,8 @@ draindrop/
 Use [Biome](https://biomejs.dev/). Always run it after making changes.
 
 ```bash
-biome check --write --unsafe draindrop.user.js
-biome check draindrop.user.js   # Must report zero errors and warnings
+biome check --write --unsafe raindrop-sweep.user.js
+biome check raindrop-sweep.user.js   # Must report zero errors and warnings
 ```
 
 ### Userscript metadata block
@@ -29,7 +29,7 @@ Keep `@grant none` — do not use `GM_*` APIs.
 
 ### How it works
 
-Draindrop does **not** call the Raindrop REST API directly. It manipulates
+Raindrop Sweep does **not** call the Raindrop REST API directly. It manipulates
 the DOM rendered by the Raindrop SPA.
 
 - Bookmarks are rendered as `article[data-id]` elements

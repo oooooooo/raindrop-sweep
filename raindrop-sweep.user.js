@@ -1,14 +1,14 @@
 // ==UserScript==
-// @name         Draindrop
-// @namespace    https://github.com/oooooooo/draindrop
+// @name         Raindrop Sweep
+// @namespace    https://github.com/oooooooo/raindrop-sweep
 // @version      0.9.0
 // @description  Open 16 Raindrop bookmarks in new tabs and delete them — one click.
 // @match        https://app.raindrop.io/*
 // @grant        none
 // @run-at       document-idle
-// @homepageURL  https://github.com/oooooooo/draindrop
-// @updateURL    https://raw.githubusercontent.com/oooooooo/draindrop/main/draindrop.user.js
-// @downloadURL  https://raw.githubusercontent.com/oooooooo/draindrop/main/draindrop.user.js
+// @homepageURL  https://github.com/oooooooo/raindrop-sweep
+// @updateURL    https://raw.githubusercontent.com/oooooooo/raindrop-sweep/main/raindrop-sweep.user.js
+// @downloadURL  https://raw.githubusercontent.com/oooooooo/raindrop-sweep/main/raindrop-sweep.user.js
 // ==/UserScript==
 
 (() => {
@@ -37,10 +37,7 @@
 		const total = document.querySelectorAll("article[data-id]").length;
 		const shown = Math.min(total, OPEN_LIMIT);
 		setStatus(total > 0 ? `${total} found` : "No bookmarks found");
-		setBtn(
-			total > 0 ? `Open & Remove (${shown})` : "Open & Remove",
-			total === 0,
-		);
+		setBtn(total > 0 ? `Open & Sweep (${shown})` : "Open & Sweep", total === 0);
 	}
 
 	// Must stay synchronous — async would consume the user gesture token before
@@ -121,7 +118,7 @@
 			fontWeight: "600",
 			boxShadow: "0 3px 12px rgba(0,0,0,.28)",
 		});
-		btn.textContent = "Open & Remove";
+		btn.textContent = "Open & Sweep";
 		btn.disabled = true;
 		btn.addEventListener("click", onClickBtn);
 
